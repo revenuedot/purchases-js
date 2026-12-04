@@ -9,6 +9,8 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "daily"
+    # RevenueDot: dependencies follow upstream through the fork pipeline, so no version-update PRs. Security updates still open.
+    open-pull-requests-limit: 0
     cooldown:
       default-days: 3
       exclude:
